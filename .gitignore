@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Local runtime generated data (keep folder clean)
+Mini-Project-Student-Management-System/data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
